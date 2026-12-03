@@ -1,0 +1,85 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/Telefe_2018.png/revision/latest/scale-to-width-down/30?cb=20220502230721&path-prefix=es" group-title="General",Telefe | VIP
+http://181.209.91.106:2222/Live/a4d214eca6f587cf8de9df2015bdfd88/telefe_480.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",El Trece | VIP
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",El Trece Satelital | VIP
+https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",Canal 7 | VIP
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/tvpublica.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",America TV | VIP
+https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8
+#EXTINF:-1 tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png" group-title="General",El Nueve | VIP
+http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Canal9.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png" group-title="General",El Nueve Interior | VIP
+https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8
+#EXTINF:-1 tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png" group-title="General",TN | VIP
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
+#EXTINF:-1 tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png" group-title="General",TN Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/719b8-4446k-bgh4e-5pp8f.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",ARGENTINA 12 | VIP
+https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",C5N | VIP
+https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",C5N Op. 1 HD | VIP
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/C5NHD.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/A24_%282025%29.svg/960px-A24_%282025%29.svg.png" group-title="General",A24 | VIP
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/a24_720.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/A24_%282025%29.svg/960px-A24_%282025%29.svg.png" group-title="General",A24 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/eh9gc-bail8-o30pk-k1hih.m3u8
+#EXTINF:-1 tvg-logo="" group-title="General",Canal 26 | VIP
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",TyC Sports | VIP
+https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 1 | VIP
+http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 1 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2 | VIP
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 3 | VIP
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 3 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 4 | VIP
+http://emotls.ddns.net:8080/mnp/bPHSdXgELpUR4JkCe3Qu5mV6zn8qMwjTY/output.mpd
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 4 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FOX SPORTS 1 | VIP
+http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FOX SPORTS 1 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FOX SPORTS 2 | VIP
+http://181.209.37.74:8001/play/a09b/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FOX SPORTS 2 Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/km6lk-2io4c-7f9jm-peep.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FOX SPORTS 3 | VIP
+https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8_720p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN PREMIUM | VIP
+https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52_720p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",TNT SPORTS HD | VIP
+http://cdn-zapster-ros.trapemn.tv:1935/CD-Latam-DV1219/TNT_SPORTS_HD/chunks.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Deportes",TNT SPORTS Op. 1 | VIP
+https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",A&E | VIP
+http://181.209.37.74:8001/play/a09h/index.m3u8?token=miguel2026
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
