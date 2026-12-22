@@ -89,7 +89,7 @@ Si encontrás un error o un canal caído, abrí un [Issue](../../issues) indican
 ## 🙌 Créditos
 
 - App original: **Compunilla Tigre TV** (sus respectivos creadores)
-- MOD y mantenimiento: **[@martinez-x25](https://github.com/martinez-x25)**
+- MOD y mantenimiento: **[@martinez-x25](https://github.com/martinez-x25)**o sino busca martinez-x25 en github buscame en github y en youtube.
 
 ---
 
